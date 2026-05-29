@@ -1,0 +1,11 @@
+{"nodes": [{
+    "interfaces": [{
+        "macAddress": "DC:BB:93:C5:39:D9",
+        "name": "pc1_eth0",
+        "ipAddress": "192.168.137.130",
+        "ifaceBName": null
+    }],
+    "name": "pc1",
+    "arpTable": {},
+    "nodeType": "COMPUTER"
+}]}

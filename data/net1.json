@@ -1,0 +1,35 @@
+{"nodes": [
+    {
+        "interfaces": [{
+            "macAddress": "DC:E7:D6:26:F5:26",
+            "name": "pc1_eth0",
+            "ipAddress": "192.168.143.56",
+            "ifaceBName": "pc2_eth0"
+        }],
+        "name": "pc1",
+        "arpTable": {},
+        "nodeType": "COMPUTER"
+    },
+    {
+        "interfaces": [{
+            "macAddress": "47:7A:58:20:E3:6D",
+            "name": "pc2_eth0",
+            "ipAddress": "192.168.2.55",
+            "ifaceBName": "pc1_eth0"
+        }],
+        "name": "pc2",
+        "arpTable": {},
+        "nodeType": "COMPUTER"
+    },
+    {
+        "interfaces": [{
+            "macAddress": "3D:B5:90:BB:6E:ED",
+            "name": "pc3_eth0",
+            "ipAddress": "192.168.143.69",
+            "ifaceBName": null
+        }],
+        "name": "pc3",
+        "arpTable": {},
+        "nodeType": "COMPUTER"
+    }
+]}
