@@ -103,19 +103,4 @@ Mini Packet Tracer is a desktop application that allows users to design and simu
 - You can reload the state of my application by choosing Load from the File menu.
   Select the previously saved .json file, and the application will reconstruct the entire network exactly as it was.
 
-## Phase 4: Task 2
-
-Representative sample of the events that occur when your program runs:
-
-- X is added into Y: new node creation is logged
-- X is removed from Y: existing node removal is logged
-- Entire state is saved to a json file
-- Entire state is loaded from a json file
-
-## Phase 4: Task 3
-
-I think, the way I handle protocol operations (ICMP and ARP) could be improved. At the current implementation, my Node.java is aware both about the different types of protocols and about the protocol interface itself. However, node.java should logically be only aware of the procols it can use and not about how to make a protocol.
-
-I would just tweak a little how protocol types store its protocol handlers.
-
 
